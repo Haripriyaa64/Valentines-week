@@ -1,0 +1,97 @@
+/* ========================================
+   GLOBAL RESET
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ========================================
+   SCROLLBAR STYLING
+   ======================================== */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #ff69b4, #ff1493);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #ff1493, #ff69b4);
+    box-shadow: 0 0 20px rgba(255, 105, 180, 1);
+}
+
+/* ========================================
+   DASHBOARD MODAL
+   ======================================== */
+
+#dashboard {
+    transition: opacity 0.3s ease;
+}
+
+#dashboard.show {
+    display: block !important;
+    opacity: 1 !important;
+}
+
+/* ========================================
+   PERFORMANCE
+   ======================================== */
+
+.floating-emoji,
+.hover-glow,
+.day-card-glow {
+    will-change: transform, opacity;
+}
+
+body {
+    background: #0b0b0b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.playlist-title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.playlist {
+    width: 350px;
+    margin: 30px auto;
+}
+
+.song-item {
+    background: #1c1c1c;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.song-item:hover {
+    background: #2a2a2a;
+    transform: scale(1.05);
+}
+
+.song-item.playing {
+    background: #1e90ff;
+    box-shadow: 0 0 20px #1e90ff;
+}

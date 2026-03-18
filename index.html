@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chocolate Day 🍫 | Valentine's Week Memes</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="js/main.js"></script>
+
+</head>
+<body class="bg-black min-h-screen overflow-hidden">
+    <div id="bubbleCursor"></div>
+
+    
+    <!-- Particle Background Canvas -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- FLOATING EMOJIS CONTAINER -->
+    <div id="floatingContainer" class="fixed inset-0 pointer-events-none z-10"></div>
+
+    <!-- Navigation Button -->
+    <nav class="fixed top-6 right-6 z-50">
+        <button id="openDashboard" class="glow-button bg-gradient-to-r from-pink-500 to-red-500 text-white font-bold py-3 px-6 rounded-full shadow-lg">
+            Valentine's Day Week 💕
+        </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex flex-col items-center justify-center min-h-screen relative z-20">
+        
+        
+        <!-- Title with Glow -->
+     <body class="min-h-screen flex items-center justify-center bg-black">
+<div class="flex flex-col items-center text-center pt-24">
+
+    <h1 class="text-6xl md:text-8xl font-extrabold mb-12
+        text-pink-400 tracking-widest animate-pulse
+        drop-shadow-[0_0_25px_rgba(236,72,153,0.8)]">
+        Chocolate Day 🍫
+    </h1>
+
+</div>
+
+
+        <div class="max-w-3xl px-6">
+            <p class="text-xl md:text-2xl italic text-gray-200 p-6 rounded-2xl
+                bg-white/10 backdrop-blur-md border border-blue-400/30
+                transition-all duration-500
+                hover:border-blue-400 hover:bg-blue-400/10
+                hover:shadow-[0_0_30px_rgba(59,130,246,0.7)]
+                hover:text-blue-200">
+              “Chocolates may not buy love, but they do heal a broke heart 🍫🤍”
+            </p>
+        </div>
+
+    </div>
+
+
+
+
+
+        <!-- Chocolate Container with Glow -->
+      <div id="chocolateContainer"
+     class="relative cursor-pointer mb-8 p-10 rounded-full
+            transition-all duration-500
+            hover:bg-blue-500/10
+            hover:shadow-[0_0_40px_rgba(59,130,246,0.8)]">
+
+    <div id="chocolateFull"
+         class="text-9xl md:text-[15rem] transition-transform duration-300
+                hover:scale-105">
+        🍫
+    </div>
+
+    <div id="chocolateLeft"
+         class="chocolate-half absolute top-0 left-0 opacity-0
+                text-8xl md:text-[12rem]">
+        🍫
+    </div>
+    
+    <div id="chocolateRight"
+         class="chocolate-half absolute top-0 right-0 opacity-0
+                text-8xl md:text-[12rem]">
+        🍫
+    </div>
+</div>
+
+
+            <!-- Hidden Message -->
+     <div id="hiddenMessage"
+     class="absolute inset-0 flex flex-col items-center justify-center
+            opacity-0 pointer-events-none select-none">
+
+    <!-- Main Message -->
+    <p id="mergeTrigger"
+       class="text-3xl md:text-5xl font-extrabold text-center mb-6
+              bg-gradient-to-r from-blue-400 via-pink-400 to-purple-500
+              bg-clip-text text-transparent
+              tracking-wide drop-shadow-[0_0_25px_rgba(168,85,247,0.8)]
+              cursor-pointer transition-transform duration-300
+              hover:scale-105">
+        This is not for singles 
+    </p>
+
+   <p class="text-4xl md:text-6xl font-extrabold animate-pulse drop-shadow-[0_0_30px_rgba(251,191,36,0.9)]">
+    <span class="bg-gradient-to-r from-yellow-300 via-orange-400 to-pink-500 bg-clip-text text-transparent">
+        HAHA!!
+    </span>
+    <span class="ml-2 text-yellow-300">
+        😂
+    </span>
+</p>
+
+
+    <!-- Hint -->
+    <p class="mt-4 text-sm text-blue-300 italic opacity-80">
+        (click the text to fix the chocolate 👀)
+    </p>
+</div>
+
+<p class="text-xl text-gray-600 mt-8 animate-bounce">
+            👆 Click on CHOCOLATE🍫 TO SEE THE MAGIC!
+        </p>
+
+    </main>
+
+   
+
+    <!-- Dashboard Modal -->
+<div id="dashboard" class="fixed inset-0 bg-black/95 backdrop-blur-md z-50 hidden opacity-0">
+    <div class="flex items-center justify-center min-h-screen p-4">
+        <div class="glass-modal-dark max-w-6xl w-full p-8 relative max-h-[90vh] overflow-y-auto">
+            <a href="song.html"
+       class="bg-purple-500 hover:bg-purple-600
+              text-white font-semibold
+              py-2.5 px-5 rounded-full shadow-lg
+              transition-all duration-300
+              hover:scale-105">
+        🎧 Music Playlist
+    </a>
+            
+            <!-- Close Button with Glow -->
+            <button id="closeDashboard" class="close-btn-glow">
+                <span class="text-3xl">✕</span>
+            </button>
+
+
+            <!-- Animated Title -->
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-white mb-4 glow-text animate-float">
+                Valentine's Week 2024 💘
+            </h2>
+            
+            <p class="text-center text-pink-300 mb-8 text-lg">
+                Choose your day of love ✨
+            </p>
+
+            <!-- Cards Grid with Enhanced Glow Effects -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                
+                <!-- Rose Day -->
+                <a href="rose-day.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-pink-600 to-red-600" data-glow="pink">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">🌹</div>
+                            <h3 class="card-title">Rose Day</h3>
+                            <p class="card-date">Feb 7</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Propose Day -->
+                <a href="propose-day.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-purple-600 to-pink-600" data-glow="purple">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">💍</div>
+                            <h3 class="card-title">Propose Day</h3>
+                            <p class="card-date">Feb 8</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Chocolate Day -->
+                <a href="index.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-yellow-600 to-amber-700" data-glow="yellow">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">🍫</div>
+                            <h3 class="card-title">Chocolate Day</h3>
+                            <p class="card-date">Feb 9</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Teddy Day -->
+                <a href="teddy-day.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-orange-600 to-red-600" data-glow="orange">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">🧸</div>
+                            <h3 class="card-title">Teddy Day</h3>
+                            <p class="card-date">Feb 10</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Promise Day -->
+                <a href="promise-day.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-blue-600 to-indigo-700" data-glow="blue">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">🤝</div>
+                            <h3 class="card-title">Promise Day</h3>
+                            <p class="card-date">Feb 11</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Hug Day -->
+                <a href="hug-day.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-green-600 to-teal-700" data-glow="green">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">🤗</div>
+                            <h3 class="card-title">Hug Day</h3>
+                            <p class="card-date">Feb 12</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Kiss Day -->
+                <a href="kiss-day.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-red-600 to-pink-700" data-glow="red">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">💋</div>
+                            <h3 class="card-title">Kiss Day</h3>
+                            <p class="card-date">Feb 13</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Valentine's Day -->
+                <a href="valentine-day.html" class="nav-card-container">
+                    <div class="nav-card bg-gradient-to-br from-pink-700 to-red-800" data-glow="valentine">
+                        <div class="card-overlay"></div>
+                        <div class="card-content">
+                            <div class="emoji-icon">❤️</div>
+                            <h3 class="card-title">Valentine's Day</h3>
+                            <p class="card-date">Feb 14</p>
+                            <div class="card-shine"></div>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- JavaScript Files -->
+    <script src="js/particle-background.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/floating-emojis.js"></script>
+    <script src="js/chocolate-animation.js"></script>
+
+  <script>
+document.addEventListener('DOMContentLoaded', function () {
+    initParticleBackground();
+
+    const valentineEmojis = [
+        '❤️','💖','💘','💕','💞','💓'
+    ];
+
+    initFloatingEmojis(valentineEmojis, 25, 2800);
+});
+</script>
+
+
+
+</body>
+</html>
