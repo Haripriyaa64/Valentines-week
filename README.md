@@ -62,10 +62,10 @@ This project combines animations, music, floating emojis, and moving lyrics to c
 
 ## 📂 Project Structure  
 Valentines-week/
-│── index.html
-│── style.css
-│── script.js
-│── assets/
-│ ├── images/
-│ ├── music/
-│ └── screenshots/
+      │── index.html
+      │── style.css
+      │── script.js
+      │── assets/
+      │ ├── images/
+      │ ├── music/
+      │ └── screenshots/
