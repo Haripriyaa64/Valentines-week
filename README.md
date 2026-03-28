@@ -60,12 +60,3 @@ This project combines animations, music, floating emojis, and moving lyrics to c
 > No heavy frameworks  
 
 
-## 📂 Project Structure  
-Valentines-week/
-      │── index.html
-      │── style.css
-      │── script.js
-      │── assets/
-      │ ├── images/
-      │ ├── music/
-      │ └── screenshots/
